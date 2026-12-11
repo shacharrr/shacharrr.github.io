@@ -1,0 +1,4 @@
+Electric bass (fingered): FreePats "Finger Bass YR", version 2019-09-30, by Andrea Biasior (Yamaha RBX).
+Source: https://freepats.zenvoid.org/ElectricGuitar/clean-electric-bass.html (FingerBassYR-SFZ+FLAC-20190930.7z)
+License: Creative Commons CC0 1.0 (LICENSE.txt and README.txt are the archive's own files).
+Used unmodified in FretFeel; '#' in file names replaced by 's'.

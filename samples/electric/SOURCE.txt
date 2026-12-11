@@ -1,0 +1,4 @@
+Clean electric guitar: FreePats "FSBS Electric Guitar Clean #1", small bridge-pickup set, version 2026-08-07.
+Source: https://freepats.zenvoid.org/ElectricGuitar/clean-electric-guitar.html (EGuitarFSBS-clean-bridge-small-SFZ+FLAC-20260807.7z)
+License: Creative Commons CC0 1.0 (LICENSE.txt and README.txt are the archive's own files).
+Used unmodified in FretFeel; '#' in file names replaced by 's'.

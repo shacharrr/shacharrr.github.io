@@ -1,0 +1,4 @@
+Nylon-string guitar: FreePats "Spanish Classical Guitar", version 2019-06-18, by roberto@zenvoid.org.
+Source: https://freepats.zenvoid.org/Guitar/acoustic-guitar.html (SpanishClassicalGuitar-SFZ+FLAC-20190618.7z)
+License: Creative Commons CC0 1.0 (LICENSE.txt and README.txt are the archive's own files).
+Used unmodified in FretFeel; '#' in file names replaced by 's' (A#1.flac -> As1.flac).
